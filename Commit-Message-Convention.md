@@ -29,3 +29,9 @@ footer: (optional)
 (...뭔가 더 필요한 경우 추가해주세요...)
 
 예) Fix: 버그 수정
+
+<br><br><br><br>
+## 3. commit message template파일
+프로젝트 루트 디렉토리에 template 파일 넣어놨습니다. `파일명: git-commit-template.txt`
+
+터미널에 `git config commit.template [프로젝트 경로]/git-commit-template.txt`입력하시면 사용 가능.
