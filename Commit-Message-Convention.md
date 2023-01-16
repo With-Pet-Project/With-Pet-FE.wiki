@@ -32,6 +32,7 @@ footer: (optional)
 
 <br><br><br><br>
 ## 3. commit message template파일
-프로젝트 루트 디렉토리에 template 파일 넣어놨습니다. `파일명: git-commit-template.txt`
+프로젝트 루트 디렉토리에 template 파일 넣어놨습니다. 
+`파일명: git-commit-template.txt`
 
 터미널에 `git config commit.template [프로젝트 경로]/git-commit-template.txt`입력하시면 사용 가능.
