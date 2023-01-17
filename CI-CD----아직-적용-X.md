@@ -12,4 +12,5 @@
 4. 본인 원격 브랜치에 `push`(여기서 preview deploy 생성 및 e2e test진행)
 5. 문제 없으면 PR 올리기
 6. PR올린 본인 제외 다른 한 사람이 확인 후 승인하면 merge
+7. merge 후, 본인 브랜치 삭제
 
