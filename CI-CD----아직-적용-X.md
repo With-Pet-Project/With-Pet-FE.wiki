@@ -5,7 +5,7 @@
 ## testing 툴
 - cypress(E2E)
 
-## Branch Rule
+## branch protection rule
 1. 각자 개인 브랜치에서 작업.
 2. `git fetch origin production`으로 변경사항 확인
 3. 변경사항 있을 경우 충돌 해결하여 `merge`
