@@ -18,14 +18,14 @@ footer: (optional)
 - `issue tracker ID`를 참조하는 사용.(선택사항)
 <br><br><br><br>
 
-## 2. Commit Type
-- Feat: 새로운 기능 추가
-- Fix: 버그 수정
-- Docs: 문서 수정
-- Style: 코드 포맷팅, 세미콜론 누락, 코드 변경 없음 등
-- Refactor: 코드 리팩토링
-- Test: 테스트 추가, 리팩터링 테스트 
-- Chore: 빌드 작업, 패키지 관리자 구성 등 업데이트<br>
+## 2. Commit Type(수정 - imoji 추가)
+- Feat(:gift:)            : 새로운 기능 추가
+- Fix(:bug:)              : 버그 수정
+- Docs(:memo:)		  : 문서 수정
+- Style(:art:)	          : 코드 포맷팅, 세미콜론 누락, 코드 변경 없음 등
+- Refactor(:hammer:)	  : 코드 리팩토링
+- Test(:white_check_mark:): 테스트 추가, 리팩토링 테스트
+- Chore(:recycle:)	  : 빌드 작업, 패키지 관리자 구성 등 업데이트<br>
 (...뭔가 더 필요한 경우 추가해주세요...)
 
 예) Fix: 버그 수정
@@ -36,3 +36,36 @@ footer: (optional)
 `파일명: git-commit-template.txt`
 
 터미널에 `git config commit.template [프로젝트 경로]/git-commit-template.txt`입력하시면 사용 가능.
+
+```
+# <type>: <subject>
+# 50자 이내
+# 제목 끝에 마침표 금지
+
+
+
+
+########################
+# <body Message>
+# 72자 이내(추가 설명)
+
+
+
+
+############################
+# <footer>
+# Issue Tracker ID(Optional)
+
+
+
+
+################################
+#	Feat(:gift:)            : 새로운 기능 추가
+#	Fix(:bug:)              : 버그 수정
+#	Docs(:memo:)		    : 문서 수정
+#	Style(:art:)	        : 코드 포맷팅, 세미콜론 누락, 코드 변경 없음 등
+#	Refactor(:hammer:)	    : 코드 리팩토링
+#	Test(:white_check_mark:): 테스트 추가, 리팩토링 테스트
+#	Chore(:recycle:)	    : 빌드 작업, 패키지 관리자 구성 등 업데이트
+#################################
+```
