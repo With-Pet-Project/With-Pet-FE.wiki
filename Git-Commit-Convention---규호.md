@@ -32,6 +32,7 @@ footer: (optional)
  > 1. :bug:Fix: 버그 수정 
  > 2. Fix(:bug:): 버그 수정
  > 3. Fix: 버그 수정 :bug:
+ > 4. :bug: 버그 수정
 
 <br><br><br><br>
 ## 3. commit message template파일
