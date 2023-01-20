@@ -11,6 +11,9 @@
  <summary><h1>규호</h1></summary>
  <ul>
   <li>
+    <a href="">수정사항</a>
+  </li>
+  <li>
    <a href="https://github.com/With-Pet-Project/With-Pet-FE/wiki/Git-Commit-Convention---%EA%B7%9C%ED%98%B8">Git Commit Convention</a> 
   </li>
   <li><a href="https://github.com/With-Pet-Project/With-Pet-FE/wiki/React-Project-Architecture">
