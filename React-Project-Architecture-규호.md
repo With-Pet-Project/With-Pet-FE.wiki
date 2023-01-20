@@ -41,7 +41,7 @@
 ## 제 생각
 다솜님과 저의 파일 구조가 크게 다르지 않은 것 같습니다. 다만, `react-query`의 경우 `query key`관리를 위해 파일구조가 조금은 변경되어야 할 것 같습니다. <br>
 
-찾아보니 `react-qeury`를 적용할 경우 `key`를 한 곳에서 관리 하는 방법 기능별로 `queries.js`파일을 만들어 관리하는 방법 등이 있는 것 같습니다.
+찾아보니 `react-query`를 적용할 경우 `key`를 한 곳에서 관리 하는 방법 기능별로 `queries.js`파일을 만들어 관리하는 방법 등이 있는 것 같습니다.
 
 1. [key를 한 곳에서 관리하는 방법](https://tanstack.com/query/v4/docs/react/community/lukemorales-query-key-factory)
 2. [queries.js로 분리](https://itchallenger.tistory.com/693)
