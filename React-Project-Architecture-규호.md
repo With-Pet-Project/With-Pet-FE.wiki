@@ -45,3 +45,46 @@
 
 1. [key를 한 곳에서 관리하는 방법](https://tanstack.com/query/v4/docs/react/community/lukemorales-query-key-factory)
 2. [queries.js로 분리](https://itchallenger.tistory.com/693)
+
+
+---
+
+# 다솜
+
++ 어느정도 비슷한것 같아서 규호님꺼 구조 따라도 좋을 것 같아요~~! 
+
+## react-query
+ 
++ 1: 아 네 키를 중앙에서 관리하는 방법이 검색해보니 있더라구요! 1번 방법 사용하면 좋을 것 같아요 <br/>
++ 2: 저는 react-query 구문들을 커스텀 훅으로 빼서 hooks라는 폴더를 만들고 그 안에 넣을까 라는 생각을 하고 있었거든요. 
+```
+- src
+  - components
+      - Profile
+          - hooks
+              - useProfile.js // codes relate to react query
+          - Profile.js // container component
+      - Todos
+          - hooks
+              - useTodos.js // codes relate to react query
+          - Todos.js // container component
+```
+
+queries.js로 분리해도 상관없고, 어떻든 react-query구문은 컨테이너 컴포넌트와 분리하면 좋을 것 같아요.
+
++ react query로 전역적으로 에러, [로딩중일때](https://tanstack.com/query/v4/docs/react/reference/useIsFetching) 보여줄 컴포넌트도 관리할 수 있더라구요. 
+이런 default options들을 넣을 수 있는 파일을 만드는 것도 좋을 것 같아요. 지금 현재로써 생각하는 건..<br/>
+
+
+
+```
+└── src
+    └── react-query
+          ├── queryKeys // 쿼리 키 관리 파일
+          └── queryClient // QueryClient 인스턴스 생성 및 default 함수 (ex 에러 핸들러)
+      
+```
+이런 형태인데 어떻게 생각하시나요?
+
++ 기능도 토요일 이후에는 거의 확정될 것 같으니.. 폴더명이나 파일명같은 것도 같이 상의하는 것도 좋을 것 같아요 (보통 상의하는지 임의로 정하는지 잘 모르겠네요)
+
