@@ -79,7 +79,7 @@ queries.js로 분리해도 상관없고, 어떻든 react-query구문은 컨테�
 
 ```
 └── src
-    └── react-query
+    └── reactQuery
           ├── queryKeys // 쿼리 키 관리 파일
           └── queryClient // QueryClient 인스턴스 생성 및 default 함수 (ex 에러 핸들러)
       
