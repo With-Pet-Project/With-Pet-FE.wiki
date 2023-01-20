@@ -11,10 +11,7 @@
  <summary><h1>규호</h1></summary>
  <ul>
   <li>
-   <a href="https://github.com/With-Pet-Project/With-Pet-FE/wiki/Git-Commit-Convention---%EA%B7%9C%ED%98%B8">규호</a> 
-  </li>
-  <li>
-   <a href="https://github.com/With-Pet-Project/With-Pet-FE/wiki/Git-Commit-Convention---%EB%8B%A4%EC%86%9C">다솜</a> 
+   <a href="https://github.com/With-Pet-Project/With-Pet-FE/wiki/Git-Commit-Convention---%EA%B7%9C%ED%98%B8">Git Commit Convention</a> 
   </li>
  </ul>
 </details>
@@ -22,6 +19,7 @@
 <details>
  <summary><h1>다솜</h1></summary>
  <ul>
+   <li><a href="https://github.com/With-Pet-Project/With-Pet-FE/wiki/Git-Commit-Convention---%EB%8B%A4%EC%86%9C">Git Commit Convention</a></li>
    <li>
     <a href="https://github.com/With-Pet-Project/With-Pet-FE/wiki/React-Project-Architecture-%EB%8B%A4%EC%86%9C">React Project Architecture 
     </a>
