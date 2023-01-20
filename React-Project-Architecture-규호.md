@@ -2,12 +2,12 @@
 ```
 └── src
     ├── components    //ui 관련 로직
-    │    ├── auth     //login, register
+    │    ├── auth     
     │    ├── common   //carousel, header, footer....공통으로 사용되는 컴포넌트들(합성하여 재사용)
     │    └── profile     
-    ├── container    //redux 및 비지니스 로직들을 구현. `components`내에 있는 컴포넌트들의 부모
+    ├── container    
     ├── route        //라우팅 정보를 App.js에 적지 않고 분리
-    ├── pages        //`container`와 `components`에서 구현한 컴포넌트들을 합쳐서 페이지 구성
+    ├── pages        
     ├── modules      //actions, reducers, sagas 폴더를 두고 하위에서 state(auth, loading...등등)로 추가 분리
     ├── lib
     │    ├── APIs       //API함수들
