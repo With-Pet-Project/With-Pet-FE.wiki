@@ -41,7 +41,7 @@ footer: (optional)
 # 다솜
 - Chore(:gear:)	  : 빌드 작업, 패키지 관리자 구성 등 업데이트 
 
-chore 이모지만 이렇게 가는게 어떨까요.?<br>
+chore 이모지만 수정했습니다!<br>
 그리고 다른 분들 보니까 보통 사용하는 게<br> 
 
 > :bug: Fix: 버그 수정 <br>
