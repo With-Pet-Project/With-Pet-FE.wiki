@@ -18,7 +18,7 @@ footer: (optional)
 - `issue tracker ID`를 참조하는 사용.(선택사항)
 <br><br><br><br>
 
-## 2. Commit Type(수정 - imoji 추가)
+## 2. Commit Type
 - Feat(:gift:)            : 새로운 기능 추가
 - Fix(:bug:)              : 버그 수정
 - Docs(:memo:)		  : 문서 수정
