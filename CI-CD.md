@@ -3,7 +3,7 @@
 - Github Action
 
 ## testing 툴
-- cypress(E2E)
+- cypress(E2E) => 로컬에서 실행하기로 결정
 
 ## branch protection rule
 1. 각자 개인 브랜치에서 작업.
