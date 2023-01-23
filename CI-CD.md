@@ -6,7 +6,7 @@
 ------------
 ---- 수정 ----
 > ### Vercel
-> organization repo의 경우, team계정(2주간 무료) 사용 강제. 개인 레포로 fork하여 배포하기로 결정
+> - organization repo의 경우, team계정(2주간 무료) 사용 강제. 개인 레포로 fork하여 배포하기로 결정
 <br>
 
 > ### Github Action
