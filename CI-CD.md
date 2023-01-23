@@ -1,9 +1,23 @@
 ## 주요 툴
-- Vercel
-- Github Action
+
+---- 계획 ----
+### Vercel 
+### Github Action(E2E, preview, production deploy 자동화)
+------------
+---- 수정 ----
+> ### Vercel
+> organization repo의 경우, team계정(2주간 무료) 사용 강제. 개인 레포로 fork하여 배포.
+> ### Github Action
+> - 개인 브랜치로 Fork하게 되어 자동화를 구축할 경우 과정이 더 번거로워짐(E2E는 각자 로컬 진행)
+> - 추후 여유가 된다면 jest를 이용한 unit test 자동화
+--------------
+
+<br><br>
 
 ## testing 툴
 - cypress(E2E) => 로컬에서 실행하기로 결정
+
+<br><br>
 
 ## branch protection rule
 1. 각자 개인 브랜치에서 작업.
