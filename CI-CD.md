@@ -21,7 +21,7 @@
 
 <br><br>
 
-## branch protection rule
+## github flow
 1. 각자 개인 브랜치에서 작업.
 2. `production` 로컬 브랜치로 이동
 3. `git fetch` 후, 변경 사항 있으면 update.
