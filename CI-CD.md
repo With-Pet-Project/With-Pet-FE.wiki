@@ -7,7 +7,7 @@
 <br><br>
 
 ## testing 툴
-- cypress(E2E) => 로컬에서 실행하기로 결정, 원한다면 preview deploy에서 자동테스팅 가능.
+- cypress(E2E) => 로컬에서 실행하기로 결정, 원한다면 preview deploy에서 자동 테스팅 가능.
 
 <br><br>
 
@@ -16,10 +16,13 @@ https://with-pet-fe.vercel.app/
 
 <br><br>
 
-## Preview URL
-### 규호: with-pet-fe-cgh123198-with-pet-prod.vercel.app<br>
-### 다솜: with-pet-fe-git-fork-datoybi-<em>[A]-[B]</em>-with-pet-prod.vercel.app
+## Preview URL(해당 url은 push한 원격 브랜치 삭제 전까지 유효)
+### 규호: https://with-pet-fe-cgh123198-with-pet-prod.vercel.app<br>
+### 다솜: https://with-pet-fe-git-fork-datoybi-<em>[A]-[B]</em>-with-pet-prod.vercel.app
 - [A]-[B]의 경우, 브랜치 명을 feat/hospital로 정하고 commit했을 경우 [A]는 `feat`, [B]는 `hospital`이 들어감.
+KaKao API를 사용한 변경 사항이 존재할 경우 
+1) `카카오 디벨로퍼`에서 `사이트 도메인`에 해당 url 등록.
+2) commit => preview버전 자동 배포.
 
 <br><br>
 
