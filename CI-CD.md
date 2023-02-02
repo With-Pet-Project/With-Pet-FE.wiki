@@ -34,5 +34,5 @@ KaKao API를 사용한 변경 사항이 존재할 경우
 5. `git merge production`
 4. 본인 원격 브랜치에 `push`
 5. 문제 없으면 PR 올리기
-6. merge 후, 본인 브랜치 삭제
+6. 다른 한 사람이 코드 확인 후 approve하고 merge + 브랜치 삭제.
 
